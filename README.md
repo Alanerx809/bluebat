@@ -1,6 +1,6 @@
 # BlueBat
 
-BlueBat is a Windows desktop utility written in C++ (Qt6) that displays battery levels for your Bluetooth devices — including BLE devices and custom PC entries — in a compact taskbar overlay and system tray.
+BlueBat is a Windows desktop utility written in C++ (Qt6) that displays battery levels for your Bluetooth devices — including BLE devices and custom PC entries - in a compact taskbar overlay and system tray.
 
 ## Features
 - Taskbar overlay (up to 3 visible items) with drag-and-drop reordering and hover labels
