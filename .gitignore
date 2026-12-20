@@ -1,0 +1,54 @@
+# Build directories
+build/
+build-*/
+out/
+cmake-build-*/
+
+# CMake / Ninja / Make artifacts
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.make
+compile_commands.json
+.ninja_deps
+.ninja_log
+
+# Qt autogen & temporary files
+*_autogen/
+*_autogen_timestamp_deps
+*.qmake.stash
+*.user
+*.user.*
+*.autosave
+
+# Compiled binaries & libraries
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.pdb
+*.ilk
+*.exp
+*.res
+
+# App runtime logs
+bluebattery_diag.log
+*.log
+
+# IDE / editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
